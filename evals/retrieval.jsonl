@@ -1,0 +1,15 @@
+{"query": "refund limit approval lead", "relevant": "refunds#Approval"}
+{"query": "customer changed mind wants to return unopened item", "relevant": "refunds#Who can get a refund"}
+{"query": "partial refund some items damaged", "relevant": "refunds#How much"}
+{"query": "how long until money is back on telebirr", "relevant": "refunds#Timing"}
+{"query": "order is two weeks late lost", "relevant": "delivery#Late or lost orders"}
+{"query": "tracking code courier", "relevant": "delivery#Tracking"}
+{"query": "money taken but order shows pending payment", "relevant": "payments#Charged but order shows unpaid"}
+{"query": "charged twice duplicate capture", "relevant": "payments#Double charges"}
+{"query": "payment failed did you take money", "relevant": "payments#Failed payments"}
+{"query": "forgot password cannot log in", "relevant": "account#Login problems"}
+{"query": "change phone number on account", "relevant": "account#Changing phone number or email"}
+{"query": "orders I did not place unknown login", "relevant": "account#Suspicious activity"}
+{"query": "laptop stopped working warranty", "relevant": "warranty#Electronics"}
+{"query": "delivery fee refunded", "relevant": "refunds#How much"}
+{"query": "how many days to deliver to Hawassa", "relevant": "delivery#Delivery times"}
